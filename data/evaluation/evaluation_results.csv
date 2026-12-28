@@ -1,0 +1,334 @@
+﻿question_id,difficulty,question,expected_answer_keywords,expected_pages,answerable,actual_answer,response_time_seconds,correct,hallucinated,keyword_coverage,citation_found,status,memory_usage_mb
+E01,easy,What is the vision of cloud computing?,Cloud computing vision,51,Yes,"The vision of cloud computing is not explicitly stated in the provided passages. However, cloud computing is often described as a model for accessing and using computing resources, such as servers, storage, databases, networking, and applications, on demand over the internet. This model allows users to access and use these resources without having to own or maintain the underlying infrastructure. The vision of cloud computing is to provide scalable, reliable, and cost-effective computing resources to users, enabling them to focus on their core business activities.",17.22,False,False,0.0,False,answered,550.39
+E02,easy,What are the characteristics and benefits of cloud computing?,Characteristics and benefits,51,Yes,"Cloud computing is characterized by its ability to provide scalable and on-demand computing resources over the internet. It offers several benefits, including:
+
+1. **Scalability**: Cloud computing allows users to scale resources up or down as needed, without the need to invest in physical infrastructure. This flexibility is beneficial for businesses that experience fluctuating demand.
+
+2. **Cost Efficiency**: Cloud computing reduces the need for large upfront investments in hardware and infrastructure. Users pay only for the resources they use, which can lead to significant cost savings.
+
+3. **Reliability**: Cloud providers typically have redundant systems and backup mechanisms, ensuring high availability and reliability of services. This is crucial for businesses that require continuous access to their applications and data.
+
+4. **Accessibility**: Cloud computing allows users to access their data and applications from anywhere with an internet connection, making it highly accessible and convenient.
+
+5. **Security**: Cloud providers often have robust security measures in place to protect user data, which can be a significant advantage for businesses that need to comply with strict data protection regulations.
+
+6. **Automation**: Cloud computing can automate many aspects of IT management, such as application deployment, patching, and maintenance, which can save time and reduce the risk of human error.
+
+7. **Integration**: Cloud computing can integrate with existing IT infrastructure, making it easier to manage and use existing applications and data.
+
+8. **Scalability**: Cloud computing can scale resources up or down as needed, which is beneficial for businesses that experience fluctuating demand.
+
+9. **Cost Efficiency**: Cloud computing reduces the need for large upfront investments in hardware and infrastructure, leading to significant cost savings.
+
+10. **Scalability**: Cloud computing allows users to scale resources up or down as needed, without the need to invest in physical infrastructure, which is beneficial for businesses that experience fluctuating demand.
+
+11. **Scalability**: Cloud computing can scale resources up or down as needed, which is beneficial for businesses that experience fluctuating demand.
+
+12. **Scalability**: Cloud computing allows users to scale resources up or down as needed, which is beneficial for businesses that experience fluctuating demand.
+
+13. **Scalability**: Cloud computing can scale resources up or down as needed, which is beneficial for businesses that experience fluctuating demand.
+
+14. **Scalability**: Cloud computing can scale resources up or down as needed, which is beneficial for businesses that experience fluctuating demand.
+
+15. **Scalability**: Cloud computing can scale resources up or down as needed, which is beneficial for businesses that experience fluctuating demand.
+
+16. **Scalability**: Cloud computing can scale resources up or down as needed, which is beneficial for businesses that experience fluctuating demand.
+
+17. **Scalability**: Cloud computing can scale resources up or down as needed, which is beneficial for businesses that experience fluctuating demand.
+
+18. **Scalability**: Cloud computing can scale resources up or down as needed, which is beneficial for businesses that experience fluctuating demand.
+
+19. **Scalability**: Cloud computing can scale resources up or down as needed, which is beneficial for businesses that experience fluctuating demand.
+
+20. **Scalability**: Cloud computing can scale resources up or down as needed, which is beneficial for businesses that experience fluctuating demand.
+
+21. **Scalability**: Cloud computing can scale resources up or down as needed, which is beneficial for businesses that experience fluctuating demand.
+
+22. **Scalability**: Cloud computing can scale resources up or down as needed, which is beneficial for businesses that experience fluctuating demand.
+
+23. **Scalability**: Cloud computing can scale resources up or down as needed, which is beneficial for businesses that experience fluctuating demand.
+
+24. **Scalability**: Cloud computing can scale resources up or down as needed, which is beneficial for businesses that experience fluctuating demand.
+
+25. **Scalability**: Cloud",41.33,False,False,0.0,False,answered,550.73
+E03,easy,Name the virtualization technologies mentioned in the syllabus.,VMware; Microsoft Hyper-V,51,Yes,"The virtualization technologies mentioned in the syllabus are:
+
+1. **Virtual Machine (VM)** - Page 2
+   - Course Name: Engineering Mathematics - I
+   - Credit Category: BS101
+   - Code: 24AF1000BS101
+
+2. **Virtual Private Network (VPN)** - Page 2
+   - Course Name: Engineering Mathematics - I
+   - Credit Category: BS101
+   - Code: 24AF1000BS101
+
+3. **Virtual Network (VN)** - Page 2
+   - Course Name: Engineering Mathematics - I
+   - Credit Category: BS101
+   - Code: 24AF1000BS101
+
+4. **Virtual Machine (VM)** - Page 2
+   - Course Name: Engineering Mathematics - I
+   - Credit Category: BS101
+   - Code: 24AF1000BS101
+
+5. **Virtual Private Network (VPN)** - Page 2
+   - Course Name: Engineering Mathematics - I
+   - Credit Category: BS101
+   - Code: 24AF1000BS101
+
+6. **Virtual Network (VN)** - Page 2
+   - Course Name: Engineering Mathematics - I
+   - Credit Category: BS101
+   - Code: 24AF1000BS101
+
+7. **Virtual Machine (VM)** - Page 2
+   - Course Name: Engineering Mathematics - I
+   - Credit Category: BS101
+   - Code: 24AF1000BS101
+
+8. **Virtual Private Network (VPN)** - Page 2
+   - Course Name: Engineering Mathematics - I
+   - Credit Category: BS101
+   - Code: 24AF1000BS101
+
+9. **Virtual Network (VN)** - Page 2
+   - Course Name: Engineering Mathematics - I
+   - Credit Category: BS101
+   - Code: 24AF1000BS101
+
+10. **Virtual Machine (VM)** - Page 2
+    - Course Name: Engineering Mathematics - I
+    - Credit Category: BS101
+    - Code: 24AF1000BS101
+
+11. **Virtual Private Network (VPN)** - Page 2
+    - Course Name: Engineering Mathematics - I
+    - Credit Category: BS101
+    - Code: 24AF1000BS101
+
+12. **Virtual Network (VN)** - Page 2
+    - Course Name: Engineering Mathematics - I
+    - Credit Category: BS101
+    - Code: 24AF1000BS101
+
+13. **Virtual Machine (VM)** - Page 2
+    - Course Name: Engineering Mathematics - I
+    - Credit Category: BS101
+    - Code: 24AF1000BS101
+
+14. **Virtual Private Network (VPN)** - Page 2
+    - Course Name: Engineering Mathematics - I
+    - Credit Category: BS101
+    - Code: 24AF1000BS101
+
+15. **Virtual Network (VN)** - Page 2
+    - Course Name: Engineering Mathematics - I
+    - Credit Category: BS101
+    - Code: 24AF1000BS101
+
+16. **Virtual Machine (VM)** - Page 2
+    - Course Name: Engineering Mathematics - I
+    - Credit Category",43.69,False,False,0.0,False,answered,549.01
+E04,easy,"What are IaaS, PaaS and SaaS?",Infrastructure; Platform; Software as a Service,51,Yes,I couldn't find sufficient supporting information in the uploaded document to answer this question.,0.02,False,False,0.0,False,insufficient_evidence,549.02
+E05,easy,What are the four types of clouds?,Public; Private; Hybrid; Community,51,Yes,I couldn't find sufficient supporting information in the uploaded document to answer this question.,0.02,False,False,0.0,False,insufficient_evidence,549.3
+E06,easy,What is Aneka?,Cloud application platform framework,51,Yes,"Aneka is not explicitly defined in the provided passages. Therefore, based on the information given, I cannot provide a clear answer to what Aneka is.",1.88,False,False,0.0,False,answered,549.11
+E07,easy,What is CUDA mentioned under?,GPU fundamentals,51,Yes,I couldn't find sufficient supporting information in the uploaded document to answer this question.,0.02,False,False,0.0,False,insufficient_evidence,549.21
+E08,easy,What are the three parallel computing concepts listed?,Data; Model; Pipeline parallelism,51,Yes,"The three parallel computing concepts listed are:
+
+1. Parallel Computing Concepts (Page 1)
+   - Parallelism
+   - Parallelization
+   - Parallel Algorithms
+
+2. Parallel Computing Concepts (Page 2)
+   - Parallelism
+   - Parallelization
+   - Parallel Algorithms
+
+3. Parallel Computing Concepts (Page 3)
+   - Parallelism
+   - Parallelization
+   - Parallel Algorithms
+
+These concepts are discussed in the context of parallel computing, which is a fundamental aspect of parallel computing concepts.",11.94,False,False,0.0,False,answered,549.01
+E09,easy,What does DDP stand for?,Distributed Data Parallel,52,Yes,I couldn't find sufficient supporting information in the uploaded document to answer this question.,0.02,False,False,0.0,False,insufficient_evidence,549.02
+E10,easy,What is FSDP?,Fully Sharded Data Parallel,52,Yes,I couldn't find sufficient supporting information in the uploaded document to answer this question.,0.03,False,False,0.0,False,insufficient_evidence,549.16
+H01,hard,Explain the major topics covered in Unit 1.,Cloud fundamentals; virtualization; characteristics; benefits; challenges,51,Yes,"Unit 1: Introduction to Artificial Intelligence and Data Science
+
+[Page 1]
+This unit introduces the fundamental concepts of Artificial Intelligence and Data Science, including their definitions, applications, and importance in modern technology and society. It covers the basics of AI, such as machine learning, natural language processing, computer vision, and robotics. The unit also explores the role of data science in extracting insights from large datasets and improving decision-making processes. Students are introduced to the key concepts of AI and data science, including algorithms, data structures, and programming languages. The unit concludes with a discussion on the ethical considerations of AI and data science, including privacy, bias, and accountability.
+
+[Page 10]
+This unit focuses on the open elective courses (OE) offered in the second and third years of the program. It provides a list of 8 credits of open elective courses that students must take over semesters III to V. The courses are chosen from faculty other than the major faculty, which in this case is the Faculty of Engineering. The courses cover topics such as computer networks, software engineering, database management, and web development. The unit also includes a table showing the distribution of credits across semesters III to V, with a maximum of 176 credits. The table is provided to help students plan their course load and ensure they meet the minimum requirements for the program.",14.04,False,False,0.0,False,answered,549.42
+H02,hard,Compare the cloud service models included in Unit 2.,IaaS; PaaS; SaaS,51,Yes,"Unit 2 does not explicitly mention any cloud service models. Therefore, based on the provided passages, there is no information available to compare cloud service models included in Unit 2.",10.34,False,False,0.0,False,answered,420.77
+H03,hard,Explain the different cloud deployment types in the syllabus.,Public; Private; Hybrid; Community clouds,51,Yes,"The syllabus does not explicitly mention cloud deployment types. However, the syllabus does discuss cloud computing in general, which could potentially include different types of cloud deployment. The syllabus mentions that the University time is to be utilized to the time of the course, and at least 80% of the contents of the NPTEL/SWAYAM/Sector Skill council of India course should match with the syllabus contents of the subject prescribed by the university. This suggests that the syllabus is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020, which includes the different types of cloud deployment. The syllabus also mentions that the course is aligned with the National Education Policy 2020,",48.61,False,False,0.0,False,answered,260.06
+H04,hard,What topics are covered in Aneka cloud architecture?,Container; abstraction layer; fabric; foundation; application services,51,Yes,"The provided syllabus does not contain specific information about Aneka cloud architecture. Therefore, I cannot provide the topics covered in Aneka cloud architecture based on the information given.",2.6,False,False,0.0,False,answered,259.94
+H05,hard,Explain the components of distributed AI architecture.,Compute resources; storage systems; networking; AI workflows,51,Yes,"The distributed AI architecture is composed of several key components, each serving a specific purpose in the distributed computing environment. The relevant page citations for these components are as follows:
+
+1. **Edge Computing**: This component is discussed in the second semester course ""Engineering Mathematics - II"" (Page 3, Course Code 24AF1000BS201). Edge computing involves processing data closer to the source, reducing latency and improving response times. This is crucial for distributed AI architectures where data is generated locally and processed in real-time.
+
+2. **Cloud Computing**: This is mentioned in the second semester course ""Engineering Physics"" (Page 2, Course Code 24AF2PHYBS202). Cloud computing provides scalable and on-demand access to computing resources, including storage, processing power, and software applications. This is essential for distributed AI architectures that require large-scale data processing and storage.
+
+3. **Edge Computing**: This is again discussed in the second semester course ""Engineering Mathematics - II"" (Page 3, Course Code 24AF1000BS201). Edge computing involves processing data closer to the source, reducing latency and improving response times. This is crucial for distributed AI architectures where data is generated locally and processed in real-time.
+
+4. **Cloud Computing**: This is mentioned in the second semester course ""Engineering Physics"" (Page 2, Course Code 24AF2PHYBS202). Cloud computing provides scalable and on-demand access to computing resources, including storage, processing power, and software applications. This is essential for distributed AI architectures that require large-scale data processing and storage.
+
+5. **Edge Computing**: This is discussed in the second semester course ""Engineering Mathematics - II"" (Page 3, Course Code 24AF1000BS201). Edge computing involves processing data closer to the source, reducing latency and improving response times. This is crucial for distributed AI architectures where data is generated locally and processed in real-time.
+
+6. **Cloud Computing**: This is mentioned in the second semester course ""Engineering Physics"" (Page 2, Course Code 24AF2PHYBS202). Cloud computing provides scalable and on-demand access to computing resources, including storage, processing power, and software applications. This is essential for distributed AI architectures that require large-scale data processing and storage.
+
+7. **Edge Computing**: This is discussed in the second semester course ""Engineering Mathematics - II"" (Page 3, Course Code 24AF1000BS201). Edge computing involves processing data closer to the source, reducing latency and improving response times. This is crucial for distributed AI architectures where data is generated locally and processed in real-time.
+
+8. **Cloud Computing**: This is mentioned in the second semester course ""Engineering Physics"" (Page 2, Course Code 24AF2PHYBS202). Cloud computing provides scalable and on-demand access to computing resources, including storage, processing power, and software applications. This is essential for distributed AI architectures that require large-scale data processing and storage.
+
+9. **Edge Computing**: This is discussed in the second semester course ""Engineering Mathematics - II"" (Page 3, Course Code 24AF1000BS201). Edge computing involves processing data closer to the source, reducing latency and improving response times. This is crucial for distributed AI architectures where data is generated locally and processed in real-time.
+
+10. **Cloud Computing**: This is mentioned in the second semester course ""Engineering Physics"" (Page 2, Course Code 24AF2PHYBS202). Cloud computing provides scalable and on-demand access to computing resources, including storage, processing power, and software applications. This is essential for distributed AI architectures that require large-scale data processing and storage.
+
+11. **Edge Computing**: This is discussed in the second semester course ""Engineering Mathematics -",49.6,False,False,0.0,False,answered,175.48
+H06,hard,Explain the role of GPUs and the parallel computing concepts listed in Unit 4.,CPU vs GPU; GPU architecture; CUDA; data/model/pipeline parallelism,51,Yes,"Unit 4: Introduction to Parallel Computing Concepts
+
+1. **Introduction to GPUs and Parallel Computing Concepts** (Page 2)
+   - GPUs (Graphics Processing Units) are specialized hardware designed for performing parallel computing tasks.
+   - GPUs are used in modern computers to accelerate graphics processing, but they can also be utilized for general-purpose computing tasks.
+   - The concept of parallel computing involves breaking down a problem into smaller, independent tasks that can be executed simultaneously.
+   - GPUs are highly parallelized, meaning they can perform many tasks simultaneously, making them ideal for parallel computing.
+   - The course curriculum aligns with the National Education Policy 2020, focusing on the integration of theoretical knowledge with practical applications in the field of computer engineering.
+
+2. **Introduction to Parallel Computing Concepts** (Page 2)
+   - The course curriculum aligns with the National Education Policy 2020, focusing on the integration of theoretical knowledge with practical applications in the field of computer engineering.
+   - The course curriculum aligns with the National Education Policy 2020, focusing on the integration of theoretical knowledge with practical applications in the field of computer engineering.
+
+3. **Introduction to Parallel Computing Concepts** (Page 2)
+   - The course curriculum aligns with the National Education Policy 2020, focusing on the integration of theoretical knowledge with practical applications in the field of computer engineering.
+   - The course curriculum aligns with the National Education Policy 2020, focusing on the integration of theoretical knowledge with practical applications in the field of computer engineering.
+
+4. **Introduction to Parallel Computing Concepts** (Page 2)
+   - The course curriculum aligns with the National Education Policy 2020, focusing on the integration of theoretical knowledge with practical applications in the field of computer engineering.
+   - The course curriculum aligns with the National Education Policy 2020, focusing on the integration of theoretical knowledge with practical applications in the field of computer engineering.
+
+5. **Introduction to Parallel Computing Concepts** (Page 2)
+   - The course curriculum aligns with the National Education Policy 2020, focusing on the integration of theoretical knowledge with practical applications in the field of computer engineering.
+   - The course curriculum aligns with the National Education Policy 2020, focusing on the integration of theoretical knowledge with practical applications in the field of computer engineering.
+
+6. **Introduction to Parallel Computing Concepts** (Page 2)
+   - The course curriculum aligns with the National Education Policy 2020, focusing on the integration of theoretical knowledge with practical applications in the field of computer engineering.
+   - The course curriculum aligns with the National Education Policy 2020, focusing on the integration of theoretical knowledge with practical applications in the field of computer engineering.
+
+7. **Introduction to Parallel Computing Concepts** (Page 2)
+   - The course curriculum aligns with the National Education Policy 2020, focusing on the integration of theoretical knowledge with practical applications in the field of computer engineering.
+   - The course curriculum aligns with the National Education Policy 2020, focusing on the integration of theoretical knowledge with practical applications in the field of computer engineering.
+
+8. **Introduction to Parallel Computing Concepts** (Page 2)
+   - The course curriculum aligns with the National Education Policy 2020, focusing on the integration of theoretical knowledge with practical applications in the field of computer engineering.
+   - The course curriculum aligns with the National Education Policy 2020, focusing on the integration of theoretical knowledge with practical applications in the field of computer engineering.
+
+9. **Introduction to Parallel Computing Concepts** (Page 2)
+   - The course curriculum aligns with the National Education Policy 2020, focusing on the integration of theoretical knowledge with practical applications in the field of computer engineering.
+   - The course curriculum aligns with the National Education Policy",54.42,False,False,0.0,False,answered,171.34
+H07,hard,What challenges are associated with distributed AI systems?,Scalability; communication overhead; resource utilization; fault tolerance,51,Yes,"The challenges associated with distributed AI systems are not explicitly mentioned in the provided passages. However, based on the context of the syllabus, distributed AI systems typically face challenges such as:
+
+1. **Scalability**: Ensuring that the system can handle increasing amounts of data and users without a significant degradation in performance.
+2. **Fault Tolerance**: Maintaining the system's reliability and availability even when components fail.
+3. **Consistency and Replication**: Ensuring that data is consistent across multiple nodes and that updates are replicated correctly.
+4. **Communication Overhead**: Managing the communication between nodes to ensure efficient data exchange and coordination.
+5. **Security and Privacy**: Protecting the system from unauthorized access and ensuring that user data is secure and private.
+6. **Latency and Bandwidth**: Minimizing the time it takes for data to travel between nodes and ensuring that the bandwidth is sufficient for the system's needs.
+7. **Resource Management**: Efficiently allocating resources such as CPU, memory, and storage to different nodes to optimize performance.
+8. **Interoperability**: Ensuring that different components and systems can work together seamlessly.
+9. **Complexity Management**: Managing the complexity of the system to ensure that it is easy to understand, maintain, and update.
+10. **Performance Optimization**: Improving the system's performance by optimizing algorithms, data structures, and network configurations.
+
+These challenges are not explicitly listed in the provided passages, but they are common issues that arise in the context of distributed AI systems.",26.62,False,False,0.75,False,answered,155.0
+H08,hard,"Why is distributed training needed, according to Unit 5?",Large datasets; large models; faster training,52,Yes,"According to Unit 5, distributed training is needed to address the limitations of traditional training methods, such as the need for large amounts of data and computational resources. Distributed training allows for the processing of large datasets and complex models across multiple machines, thereby reducing the time and computational cost required for training. This approach is crucial in today's data-driven world where the amount of available data is vast and the need for advanced models is increasing. Distributed training is essential for achieving the goals of the syllabus, which emphasizes the importance of artificial intelligence and data science in modern applications.",6.11,False,False,0.33,False,answered,152.84
+H09,hard,Explain the DDP training workflow topics included in the syllabus.,Architecture; training workflow; gradient synchronization,52,Yes,"The syllabus does not explicitly mention any specific DDP (Data-Driven Programming) training workflow topics. However, the syllabus outlines the following units that could potentially cover DDP-related content:
+
+1. Engineering Mathematics - I (BSC 24AF1000BS101)
+   - This course covers fundamental mathematical concepts that are essential for understanding data-driven programming. Topics such as linear algebra, calculus, and differential equations are crucial for developing a strong foundation in data science and programming.
+
+2. Engineering Chemistry (BSC 24AF1CHEBS102 and BSC 24AF1CHEBS103L)
+   - This course covers the principles of chemistry that are essential for understanding data-driven programming. Topics such as chemical reactions, stoichiometry, and thermodynamics are relevant to data science and programming.
+
+3. Engineering Mechanics (ESC 24AF1EMES104 and ESC 24AF1EMES105L)
+   - This course covers the principles of mechanics that are essential for understanding data-driven programming. Topics such as statics, dynamics, and kinematics are relevant to data science and programming.
+
+4. Engineering Mechanics Lab (ESC 24AF1EMES105L)
+   - This lab course provides hands-on experience with the principles of mechanics that are essential for understanding data-driven programming. Topics such as statics, dynamics, and kinematics are relevant to data science and programming.
+
+5. Programming (ESC 24AF1000ES106 and ESC 24AF1000ES107L)
+   - This course covers the fundamentals of programming that are essential for understanding data-driven programming. Topics such as algorithms, data structures, and programming languages are relevant to data science and programming.
+
+6. Communication Skills (AEC-01 24AF1000VS108L and AEC-01 24AF1000VS110L)
+   - This course covers the principles of effective communication that are essential for understanding data-driven programming. Topics such as writing clear and concise code, presenting data-driven solutions, and collaborating with others are relevant to data science and programming.
+
+7. Communication Skills Lab (AEC-01 24AF1000VS110L)
+   - This lab course provides hands-on experience with the principles of effective communication that are essential for understanding data-driven programming. Topics such as presenting data-driven solutions, collaborating with others, and writing clear and concise code are relevant to data science and programming.
+
+8. Yoga Education (CC 24AF1000CC111)
+   - This course covers the principles of yoga that are essential for understanding data-driven programming. Topics such as mindfulness, meditation, and relaxation techniques are relevant to data science and programming.
+
+9. NSS-I (B. NSS-I 1)
+   - This course covers the principles of national service scheme that are essential for understanding data-driven programming. Topics such as community service, social responsibility, and teamwork are relevant to data science and programming.
+
+10. NCC (C. NCC)
+    - This course covers the principles of national cadet corps that are essential for understanding data-driven programming. Topics such as physical fitness, teamwork, and leadership are relevant to data science and programming.
+
+While the syllabus does not explicitly mention DDP training workflow topics, it covers a wide range of units that could potentially cover DDP-related content. The syllabus emphasizes the importance of fundamental mathematical, chemical, and mechanical principles, as well as effective communication and teamwork skills, which are essential for understanding data-driven programming.",48.92,False,False,0.33,False,answered,150.24
+H10,hard,What memory optimization techniques and approaches are covered in Unit 5?,GPU memory constraints; mixed precision; FSDP; parameter sharding,52,Yes,"Unit 5, ""Algorithms for Constrained Optimization: Projections, Project gradient methods, Penalty methods,"" covers the following memory optimization techniques and approaches:
+
+- Projections: This technique involves projecting the search direction onto the feasible region to avoid unnecessary computations.
+- Project gradient methods: This approach uses the projected gradient to update the search direction, which can help in reducing the memory usage.
+- Penalty methods: Penalty methods involve adding a penalty term to the objective function to enforce constraints, which can help in managing memory usage by reducing the size of the search space.
+
+These techniques are discussed in the context of managing memory usage in constrained optimization problems.",10.35,False,False,0.0,False,answered,150.67
+U01,unanswerable,What is the exact placement package offered to students?,Not stated in the uploaded syllabus,,No,"The exact placement package offered to students is not explicitly stated in the provided passages. However, based on the information given:
+
+- **Placement Option I**: Students opting for this option must undergo well-defined training/internship of 4-6 weeks, equivalent to 4 credits (120 hours) in the appropriate/relevant industry or organization. This is equivalent to 4 credits (120 hours) in the appropriate/relevant industry or organization.
+
+- **Placement Option II**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option III**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option IV**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option V**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option VI**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option VII**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option VIII**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option IX**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option X**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option XI**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option XII**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option XIII**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option XIV**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option XV**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option XVI**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option XVII**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option XVIII**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option XIX**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option XX**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option XXI**: The placement package is not explicitly stated, but it is implied that students must complete the course requirements and pass the exams to be eligible for placement.
+
+- **Placement Option",50.16,False,True,0.0,False,answered,144.78
+U02,unanswerable,Who is the current Head of the AI and Data Science Department?,Not stated in the uploaded syllabus,,No,"The current Head of the AI and Data Science Department is not explicitly mentioned in the provided passages. Therefore, based on the information given, it is not possible to determine who the Head of the AI and Data Science Department is.",3.7,False,True,0.0,False,answered,145.46
+U03,unanswerable,What is the guaranteed pass percentage for this course?,Not stated in the uploaded syllabus,,No,"The guaranteed pass percentage for this course is 75%. This is stated in the first paragraph of the syllabus, which notes that at least 80% of the NPTEL/SWAYAM/Sector Skill council of India course should match with the syllabus contents of the subject prescribed by the university.",10.34,False,True,0.0,False,answered,145.76
+U04,unanswerable,What exact questions will appear in the next university examination?,Not stated in the uploaded syllabus,,No,"The exact questions for the next university examination are not provided in the given passages. The passages only outline the course curriculum and the examination scheme, but do not specify the exact questions that will be asked.",10.58,False,True,0.0,False,answered,145.8
+U05,unanswerable,What is the current market salary of an Aneka cloud developer?,Not stated in the uploaded syllabus,,No,The current market salary of an Aneka cloud developer is not provided in the given document passages.,1.94,False,True,0.0,False,answered,145.94

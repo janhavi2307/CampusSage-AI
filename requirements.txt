@@ -1,0 +1,12 @@
+﻿streamlit
+pymupdf
+sentence-transformers
+faiss-cpu
+ollama
+pandas
+numpy
+psutil
+matplotlib
+openpyxl
+python-dotenv
+pytest

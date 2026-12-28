@@ -1,0 +1,20 @@
+{
+    "total_questions": 25,
+    "correct_answers": 0,
+    "accuracy_percent": 0.0,
+    "average_response_time_seconds": 18.58,
+    "total_response_time_seconds": 464.49,
+    "baseline_memory_mb": 411.73,
+    "peak_memory_mb": 550.73,
+    "memory_increase_mb": 139.0,
+    "unanswerable_questions": 5,
+    "correct_abstentions": 0,
+    "hallucinations_on_unanswerable": 5,
+    "hallucination_rate_percent": 100.0,
+    "evaluation_method": "Heuristic keyword coverage >= 50% plus expected page citation for answerable questions; explicit abstention for unanswerable questions. Manual review is still needed.",
+    "index_statistics": {
+        "chunks": 220,
+        "pages": 79,
+        "embedding_dimension": 384
+    }
+}
